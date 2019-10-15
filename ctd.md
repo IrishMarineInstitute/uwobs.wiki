@@ -1,6 +1,7 @@
 ### After a redeployment
  * Update [ctd_config.csv](https://github.com/IrishMarineInstitute/uwobs/blob/master/common/apps/ctd_config.csv)
  * Then power cycle the device.
+ * The [ctd commands](https://github.com/IrishMarineInstitute/uwobs/blob/master/common/apps/ctd_config.txt) are sent to the device after a power cycle (if enabled in previously linked ctd_config.csv file).
 
 ### Data problems...
  * Is data appearing on the windows app? It means the device is working
