@@ -1,6 +1,7 @@
 ### After a redeployment
  * Update [adcp_config.csv](https://github.com/IrishMarineInstitute/uwobs/blob/master/common/apps/adcp_config.csv)
  * Then power cycle the device.
+ * The [adcp commands](https://github.com/IrishMarineInstitute/uwobs/blob/master/common/apps/adcp_config.txt) are sent to the device after a power cycle (if enabled in previously linked adcp_config.csv file).
 
 ### Data problems...
  * If the [python receiver](http://adcp.gconode01.dm.marine.ie/) cannot be reached...
