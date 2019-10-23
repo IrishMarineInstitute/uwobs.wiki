@@ -1,3 +1,12 @@
+### After deployment of a new hydrophone
+ * copy the ssh keys using ssh-copy-id, something like ```gcouser@gconode01:~$  ssh-copy-id 'icListen@172.16.255.254'```
+ * copy the cross-compiled [rsync](https://github.com/IrishMarineInstitute/uwobs/tree/master/common/apps/collectors/rsync-3.1.1) file to the hydrophone
+```
+gcouser@gconode01:~$  ssh 'icListen@172.16.255.254' mkdir -p bin
+gcouser@gconode01:~$  scp -p path/to/cross-compiled/rsync icListen@172.16.255.254:bin/
+gcouser@gconode01:~$  ssh 'icListen@172.16.255.254' bin/rsync --help
+```
+
 ### After a redeployment
  * Update [hydrophone_config.csv](https://github.com/IrishMarineInstitute/uwobs/blob/master/common/apps/hydrophone_config.csv)
  * Then power cycle the device.
