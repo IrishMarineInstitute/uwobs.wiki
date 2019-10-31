@@ -5,3 +5,4 @@ Welcome to the uwobs wiki!
   * [ctd](ctd)
   * [fluorometer](fluorometer)
   * [hydrophone](hydrophone)
+  * [video](video)
