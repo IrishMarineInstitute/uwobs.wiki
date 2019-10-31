@@ -4,6 +4,7 @@
  * Files not appearing in the archive?
     * Are the files being written to storage on spidvid server?
       * ```dmuser@spidvid:~$ ls /mnt/video/aja-helo-1H000314```
+      * A few times we had the wrong file types being created (.mov rather than .mp4). An aja setting?
     * Is the rsync job running OK on dmdmznexstor01?
       ```
       opsuser@dmdmznexstor01:~$ tail logs/rsync-video.log
@@ -19,3 +20,11 @@
       total size is 0  speedup is 0.00```
       ```
     * What else?
+ * quick.mp4 video not being created?
+     * Is the job running OK?
+     ```
+     opsuser@dmdmznexstor01:~/dev/uwobs$ tail ~/logs/create_video_snapshots.log
+     Thu Oct 31 11:10:01 GMT 2019
+     /opt/data/spidvid/video/aja-helo-1H000314/2019/10/31 not found
+     ```
+
