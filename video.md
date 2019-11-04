@@ -2,6 +2,9 @@
  * Most of the streaming and archiving problems we've seen are related to the aja;
     * (Paul to Document)
  * Files not appearing in the archive?
+    * Is the device powered on?
+    * Try the [AJA Record Video Rundeck Job](http://rundeck.dm.marine.ie/project/uwobs/job/show/aja-record-video)
+      * If the device is powered on this will normally trigger recording.
     * Are the files being written to storage on spidvid server?
       * ```dmuser@spidvid:~$ ls /mnt/video/aja-helo-1H000314```
       * A few times we had the wrong file types being created (.mov rather than .mp4). An aja setting?
